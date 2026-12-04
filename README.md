@@ -289,6 +289,7 @@ Contributions of any kind are welcome, just follow the [guidelines](.github/CONT
 - [DES RAP Book](https://pythonhealthdatascience.github.io/des_rap_book/) - A self-paced training resource on developing discrete event simulation models in Python and R, with a toggle at the top of each page allowing readers to switch between languages.
 - [Quarto Pressmark](https://mdwm.org/quarto-pressmark/) - An elegant, typographic, minimalistic theme for Quarto websites, inspired by newspapers and tufte-css, with curated fonts and extensive custom styling (see <https://github.com/skriptum/quarto-pressmark>).
 - [ggsegverse](https://ggsegverse.github.io/) - Website for the `ggsegverse` R package ecosystem for brain-segmentation visualisation, with custom theming and JavaScript integration with the r-universe API.
+- [Clinical Trial Watch](https://github.com/partrita/clinicaltrial-watch) - Automated ClinicalTrials.gov monitoring: tracks recruitment status, phase and primary completion date changes for the trials you follow and publishes the before/after history as a Quarto website (see <https://partrita.github.io/clinicaltrial-watch/>).
 
 ### Book formats
 
