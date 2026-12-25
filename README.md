@@ -226,6 +226,7 @@ Contributions of any kind are welcome, just follow the [guidelines](.github/CONT
 - [rumdl](https://github.com/rvben/rumdl) - Markdown linter and formatter written in Rust.
 - [LTeX+](https://github.com/ltex-plus/ltex-ls-plus) - A LanguageTool-based grammar and spell-checking language server with support for Quarto alongside LaTeX, Markdown, and R Markdown.
 - [brand.yml](https://github.com/posit-dev/brand-yml) - A portable YAML specification with R and Python tooling for codifying brand guidelines that Quarto applies across HTML, dashboard, `revealjs`, and Typst formats.
+- [pandoc-verify-dois](https://github.com/lewis-hue/pandoc-verify-dois) - MIT Pandoc and Quarto Lua filter (`verify-dois.lua`) with a zero-dependency Python helper that verifies DOIs, detects retracted papers, and checks BibTeX publication years against Crossref and OpenAlex during compilation.
 
 ## AI & LLMs
 
