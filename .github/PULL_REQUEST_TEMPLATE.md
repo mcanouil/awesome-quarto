@@ -7,6 +7,7 @@
 ## Requirements for your Awesome item list
 
 Please do not submit Quarto extensions to this list, instead submit to:
+
 - [Quarto.org Extensions Listing](https://quarto.org/docs/extensions/) - Quarto extensions listing from <https://quarto.org>.
 - [Quarto Extensions Listing](https://m.canouil.dev/quarto-extensions/) - A curated collection of extensions offering an interface to browse, search, and filter extensions by categories and keywords, then install them effortlessly with a simple click or command.
 
@@ -29,7 +30,9 @@ Please check that your item meets these requirements:
 - [ ] If a duplicate item exists, discuss why the new item should replace it.
 - [ ] Check your spelling & grammar.
 - [ ] The item must follow this format:
-  ```
+
+  ```markdown
   - [item name](https link) - Description beginning with capital, ending in period.
   ```
+
 - [ ] Be sure to have read the [contributing guidelines](CONTRIBUTING.md).

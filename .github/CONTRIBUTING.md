@@ -28,6 +28,7 @@ An item is accepted only if it meets all of these rules:
 - If a duplicate item exists, discuss why the new item should replace it.
 - Check your spelling & grammar.
 - The item must follow this format:
-  ```
+
+  ```markdown
   - [item name](https link) - Description beginning with capital, ending in period.
   ```
