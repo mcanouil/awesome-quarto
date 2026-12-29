@@ -11,6 +11,9 @@ Please do not submit Quarto extensions to this list, instead submit to:
 - [Quarto Extensions Listing](https://m.canouil.dev/quarto-extensions/) - A curated collection of extensions offering an interface to browse, search, and filter extensions by categories and keywords, then install them effortlessly with a simple click or command.
 
 - [ ] Only has awesome items. Awesome lists are curations of the best, not everything.
+- [ ] The content itself is in English, not only its README.
+- [ ] Is useful to Quarto users, and has been public long enough to show that it is maintained.
+- [ ] Is not part of a bulk promotion, such as the same project submitted to many lists at once.
 - [ ] Does not contain items that are unmaintained, has archived repo, deprecated, or missing docs. If you really need to include such items, they should be in a separate Markdown file.
 - [ ] Entries have a description, unless the title is descriptive enough by itself. It rarely is though.
 - [ ] Has consistent formatting and proper spelling/grammar.
