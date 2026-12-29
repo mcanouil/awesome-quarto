@@ -298,7 +298,7 @@ Contributions of any kind are welcome, just follow the [guidelines](.github/CONT
 - [Python for Data Analysis, 3E](https://github.com/wesm/pydata-book) - "Python for Data Analysis" book third edition (see <https://wesmckinney.com/book/>).
 - [Network Science: Models, Mathematics, and Computation](https://github.com/network-science-notes/network-science-notes.github.io) - Undergraduate lecture notes in network science featuring custom CSS and companion live-coding notebooks via Google Colab. (see <https://network-science-notes.github.io/>).
 - [Quarto for Scientists](https://github.com/njtierney/qmd4sci) - A living book teaching scientists to write reproducible reports with Quarto (see <https://qmd4sci.njtierney.com/>).
-- [Quarto: The Practical Guide](https://github.com/mine-cetinkaya-rundel/quarto-tdg) - A concept-first guide to Quarto by Mine Çetinkaya-Rundel and Charlotte Wickham, complementing the official reference documentation (see <https://quarto-tdg.org/>).
+- [Quarto: The Practical Guide](https://github.com/mine-cetinkaya-rundel/quarto-tpg) - A concept-first guide to Quarto by Mine Çetinkaya-Rundel and Charlotte Wickham, complementing the official reference documentation (see <https://quarto-tpg.com/>).
 - [Applied Machine Learning for Tabular Data](https://github.com/aml4td/website) - An open textbook on tabular machine learning by Max Kuhn and Kjell Johnson, keeping the core text software-agnostic and decoupled from separate computing supplements (see <https://aml4td.org/>).
 
 ### Other formats
